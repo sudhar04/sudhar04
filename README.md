@@ -120,7 +120,7 @@ Building fast, responsive, and scalable web applications with React.js and moder
 <h3>🎓 Background</h3>
 
 - B.E. Mechanical Engineering Graduate (2025)
-- Junior Full Stack Developer
+- Junior Web Developer
 - 8 months of professional experience
 
 </td>
