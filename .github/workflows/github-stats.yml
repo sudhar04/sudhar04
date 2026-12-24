@@ -1,3 +1,4 @@
+
 name: Update GitHub Profile Stats
 
 on:
@@ -33,7 +34,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Contribution Streak
-        uses: zients/github-readme-streak-stats@v2
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=${{ github.repository_owner }}&theme=dark&hide_border=true&disable_animations=true
           path: profile/streak.svg
@@ -61,3 +62,4 @@ jobs:
 
           git commit -m "Update GitHub profile stats"
           git push
+
